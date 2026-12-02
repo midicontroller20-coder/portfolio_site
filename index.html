@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Your Name – Developer & Designer</title>
+<meta name="description" content="Portfolio of Your Name: projects, about, and contact.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,800&family=Instrument+Sans:wght@400;500&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg: #eef1f6;
+    --ink: #14213d;
+    --muted: #55607a;
+    --line: #cdd5e3;
+    --accent: #2f5bea;
+    --accent-ink: #ffffff;
+    --head: "Bricolage Grotesque", "Helvetica Neue", Arial, sans-serif;
+    --body: "Instrument Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --bg: #0f1626; --ink: #e8ecf7; --muted: #9aa5c0; --line: #28324b;
+      --accent: #7c9bff; --accent-ink: #0f1626;
+    }
+  }
+  :root[data-theme="dark"] {
+    --bg: #0f1626; --ink: #e8ecf7; --muted: #9aa5c0; --line: #28324b;
+    --accent: #7c9bff; --accent-ink: #0f1626;
+  }
+
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body {
+    margin: 0; background: var(--bg); color: var(--ink);
+    font-family: var(--body); font-size: 1.0625rem; line-height: 1.65;
+  }
+  a { color: inherit; }
+  a:focus-visible, button:focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; }
+  .wrap { max-width: 860px; margin: 0 auto; padding: 0 1.5rem; }
+
+  header.nav { display: flex; justify-content: space-between; align-items: center; padding: 1.5rem 0; }
+  header.nav nav { display: flex; gap: 1.5rem; align-items: center; }
+  header.nav a { text-decoration: none; color: var(--muted); }
+  header.nav a:hover { color: var(--ink); }
+  #theme {
+    background: none; border: 1px solid var(--line); color: var(--ink);
+    border-radius: 999px; padding: .3rem .8rem; font: inherit; font-size: .9rem; cursor: pointer;
+  }
+
+  .hero { padding: 5rem 0 4rem; }
+  .hero h1 {
+    font-family: var(--head); font-weight: 800; letter-spacing: -0.03em;
+    font-size: clamp(3rem, 11vw, 7rem); line-height: .95; margin: 0 0 1.5rem;
+  }
+  .hero p { max-width: 34rem; font-size: 1.25rem; color: var(--muted); margin: 0 0 2rem; }
+  .btn {
+    display: inline-block; background: var(--accent); color: var(--accent-ink);
+    padding: .75rem 1.5rem; border-radius: 6px; text-decoration: none; font-weight: 500;
+  }
+  .btn:hover { filter: brightness(1.08); }
+
+  section { padding: 3rem 0; border-top: 1px solid var(--line); }
+  section h2 { font-family: var(--head); font-size: 1.75rem; letter-spacing: -0.01em; margin: 0 0 1.5rem; }
+
+  .project {
+    display: grid; grid-template-columns: 1fr auto; gap: .25rem 1.5rem;
+    padding: 1.25rem 0; border-bottom: 1px solid var(--line); text-decoration: none;
+  }
+  .project:first-of-type { padding-top: 0; }
+  .project h3 { font-family: var(--head); font-size: 1.35rem; margin: 0; }
+  .project:hover h3 { color: var(--accent); }
+  .project p { grid-column: 1; margin: 0; color: var(--muted); max-width: 36rem; }
+  .project .tags { grid-column: 2; grid-row: 1 / span 2; align-self: center; color: var(--muted); font-size: .9rem; text-align: right; }
+
+  .skills { display: flex; flex-wrap: wrap; gap: .5rem; padding: 0; margin: 1.5rem 0 0; list-style: none; }
+  .skills li { border: 1px solid var(--line); border-radius: 999px; padding: .25rem .9rem; font-size: .95rem; }
+  .about p { max-width: 38rem; margin: 0; }
+
+  footer { padding: 3rem 0 4rem; color: var(--muted); font-size: .95rem; }
+  footer a { color: var(--ink); }
+
+  @media (max-width: 560px) {
+    .project { grid-template-columns: 1fr; }
+    .project .tags { grid-column: 1; grid-row: auto; text-align: left; margin-top: .5rem; }
+  }
+  @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="nav">
+    <strong>Your Name</strong>
+    <nav>
+      <a href="#work">Work</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+      <button id="theme" type="button" aria-label="Toggle dark mode">Theme</button>
+    </nav>
+  </header>
+
+  <main>
+    <div class="hero">
+      <h1>Hi, I’m Your Name.</h1>
+      <p>I build fast, friendly websites and apps. Currently open to freelance projects and full-time roles.</p>
+      <a class="btn" href="#contact">Get in touch</a>
+    </div>
+
+    <section id="work">
+      <h2>Selected work</h2>
+      <a class="project" href="https://github.com/yourusername/project-one">
+        <h3>Project One</h3>
+        <p>A short description of what it does and the problem it solves.</p>
+        <span class="tags">HTML, CSS, JavaScript</span>
+      </a>
+      <a class="project" href="https://github.com/yourusername/project-two">
+        <h3>Project Two</h3>
+        <p>Another project. Mention your role and one result you’re proud of.</p>
+        <span class="tags">React, Node.js</span>
+      </a>
+      <a class="project" href="https://github.com/yourusername/project-three">
+        <h3>Project Three</h3>
+        <p>A third project, maybe something you built just for fun.</p>
+        <span class="tags">Python, Flask</span>
+      </a>
+    </section>
+
+    <section id="about" class="about">
+      <h2>About me</h2>
+      <p>Write two or three sentences about who you are, what you’re good at, and what you enjoy working on. Keep it personal and specific.</p>
+      <ul class="skills">
+        <li>JavaScript</li><li>HTML & CSS</li><li>React</li><li>Python</li><li>Git</li><li>UI design</li>
+      </ul>
+    </section>
+
+    <section id="contact">
+      <h2>Contact</h2>
+      <p>The best way to reach me is email: <a href="mailto:you@example.com">you@example.com</a></p>
+      <p>
+        <a href="https://github.com/yourusername">GitHub</a> ·
+        <a href="https://linkedin.com/in/yourusername">LinkedIn</a>
+      </p>
+    </section>
+  </main>
+
+  <footer>© <span id="year"></span> Your Name</footer>
+</div>
+
+<script>
+  document.getElementById("year").textContent = new Date().getFullYear();
+  var root = document.documentElement;
+  document.getElementById("theme").addEventListener("click", function () {
+    var dark = root.dataset.theme
+      ? root.dataset.theme === "dark"
+      : window.matchMedia("(prefers-color-scheme: dark)").matches;
+    root.dataset.theme = dark ? "light" : "dark";
+  });
+</script>
+</body>
+</html>
